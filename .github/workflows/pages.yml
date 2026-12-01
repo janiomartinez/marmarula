@@ -34,7 +34,7 @@ jobs:
           MARMARULA_WHATSAPP_NUMBER: ${{ vars.WHATSAPP_NUMBER || '573000000000' }}
           MARMARULA_INSTAGRAM_USER: ${{ vars.INSTAGRAM_USER || 'marmarula' }}
         run: python -m app.build_static --out dist --base "/${{ github.event.repository.name }}"
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
